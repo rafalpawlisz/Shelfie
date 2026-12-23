@@ -149,6 +149,9 @@ class DecorationSuggesterTest {
     @Test
     fun `a branded biscuit wears the cookie it is`() {
         assertEquals("🍪", DecorationSuggester.suggest("oreo"))
+        assertEquals("🍪", DecorationSuggester.suggest("speculoos"))
+        assertEquals("🍪", DecorationSuggester.suggest("Speculoos"))
+        assertEquals("🍪", DecorationSuggester.suggest("pasta speculoos"))
     }
 
     @Test

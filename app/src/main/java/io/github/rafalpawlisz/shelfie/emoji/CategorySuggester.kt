@@ -176,7 +176,7 @@ object CategorySuggester {
             "muffinki", "babeczki", "cupcake",
             "popcorn", "chipsy", "chrupki", "prazynki", "paluszki", "krakersy", "przekaski",
             "ciasto", "ciastka", "ciastko", "herbatniki", "cake", "biszkopty", "sernik",
-            "kruche", "cookies", "pierniki", "oreo",
+            "kruche", "cookies", "pierniki", "oreo", "speculoos",
             "sucharki", "wafle", "wafelki", "andruty",
             "krowki", "michalki", "toffi", "irysy",
             "orzechy", "orzech", "migdaly", "nerkowce", "nuts", "pistacje", "nasiona", "pestki",

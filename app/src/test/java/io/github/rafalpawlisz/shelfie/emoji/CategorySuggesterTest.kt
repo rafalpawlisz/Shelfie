@@ -489,6 +489,18 @@ class CategorySuggesterTest {
     }
 
     @Test
+    fun `speculoos is a biscuit on the sweets shelf`() {
+        // Reported from real shopping: the name matched nothing at all — a
+        // plain gap, since the word is the whole name. The spread still leads
+        // with a word of its own and keeps the jar.
+        assertEquals(ProductCategory.SWEETS, CategorySuggester.suggest("speculoos"))
+        assertEquals(ProductCategory.SWEETS, CategorySuggester.suggest("Speculoos"))
+        assertEquals(ProductCategory.SWEETS, CategorySuggester.suggest("pasta speculoos"))
+        assertEquals(ProductCategory.SWEETS, CategorySuggester.suggest("ciastka speculoos"))
+        assertEquals(ProductCategory.CANNED, CategorySuggester.suggest("krem speculoos"))
+    }
+
+    @Test
     fun `a branded aperitif reaches the alcohol shelf, later inflections included`() {
         // Reported from real shopping: "aperol" matched nothing at all. A plain
         // gap rather than a wrong hit — the name is the bottle and nothing in
