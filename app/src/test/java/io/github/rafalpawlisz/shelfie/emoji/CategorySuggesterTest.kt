@@ -461,6 +461,21 @@ class CategorySuggesterTest {
     }
 
     @Test
+    fun `demineralised water is household chemicals, not a drink`() {
+        // Reported from real shopping: "woda" leads the name, so the word won
+        // and filed water for irons and batteries with the drinks. Only the
+        // phrase outranks it; mineral water keeps its aisle.
+        assertEquals(ProductCategory.CLEANING, CategorySuggester.suggest("woda demineralizowana"))
+        assertEquals(ProductCategory.CLEANING, CategorySuggester.suggest("Woda demineralizowana"))
+        assertEquals(
+            ProductCategory.CLEANING,
+            CategorySuggester.suggest("woda demineralizowana do żelazek"),
+        )
+        assertEquals(ProductCategory.DRINKS, CategorySuggester.suggest("woda mineralna"))
+        assertEquals(ProductCategory.DRINKS, CategorySuggester.suggest("woda"))
+    }
+
+    @Test
     fun `the mountain water names the drinks aisle on its own`() {
         // The brand went in as a word, so the brand alone must reach the aisle;
         // "woda" was already there to carry the full name.

@@ -232,6 +232,10 @@ object CategorySuggester {
             "talerzyki", "kubeczki", "jednorazowe",
             "plyn", "detergent", "plyn do naczyn", "kapsulki", "proszek", "ploczka",
             "odplamiacz", "wybielacz", "odswiezacz", "plyn do szyb", "mleczko",
+            // Water for irons and batteries, sold with the household chemicals.
+            // A phrase, because "woda" leads the name and would otherwise send
+            // it to the drinks aisle before the modifier gets a turn.
+            "woda demineralizowana",
             "miotla", "zmiotka", "szufelka", "gabka", "zmywak", "sciereczka", "scierka",
             "worki na smieci", "worki", "smieci", "pranie", "plyn do plukania",
             // "rękawiczek" is not reachable from "rękawiczki" by stripping an
